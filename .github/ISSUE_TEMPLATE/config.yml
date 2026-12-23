@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Help (Discussions)
+    url: https://github.com/botrave/botrave/discussions/categories/help
+    about: Ask a question or get help with setup and daily use.
+  - name: Ideas (Discussions)
+    url: https://github.com/botrave/botrave/discussions/categories/ideas
+    about: Suggest a feature or share feedback.
+  - name: Show (Discussions)
+    url: https://github.com/botrave/botrave/discussions/categories/show
+    about: Share how you use botrave.
+  - name: Private or security
+    url: mailto:support@botrave.ai
+    about: For private matters or security faults — never a public issue.

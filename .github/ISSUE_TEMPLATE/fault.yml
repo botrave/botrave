@@ -1,0 +1,85 @@
+name: Report a fault
+description: Something in botrave did not work as expected.
+labels: ["triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please check [Discussions](https://github.com/botrave/botrave/discussions) first for setup questions and ideas.
+        For security faults, never open a public issue — see `SECURITY.md` or mail `support@botrave.ai`.
+        Run `botrave report` in a terminal to print the plain version and environment facts below (it prints nothing private).
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: A clear, concise description of the fault.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      description: What should have happened instead.
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: botrave version
+      description: Output of `botrave --version` (or from `botrave report`).
+      placeholder: "0.11.0"
+    validations:
+      required: true
+
+  - type: input
+    id: distro
+    attributes:
+      label: Linux distribution and version
+      placeholder: "Ubuntu 24.04.2 LTS"
+    validations:
+      required: true
+
+  - type: input
+    id: desktop
+    attributes:
+      label: Desktop environment
+      placeholder: "GNOME, KDE, Hyprland, Cinnamon, headless"
+    validations:
+      required: true
+
+  - type: input
+    id: session
+    attributes:
+      label: Display session (Wayland or X11)
+      placeholder: "wayland or x11"
+    validations:
+      required: true
+
+  - type: input
+    id: cli
+    attributes:
+      label: Coding CLI(s)
+      description: Which CLI(s) and versions were involved, if any.
+      placeholder: "claude 1.0.24, codex 0.25.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: facts
+    attributes:
+      label: Output of `botrave report`
+      description: Paste the output of `botrave report`. It prints plain facts only — no paths, names, tokens, or session text.
+      render: text
+    validations:
+      required: false
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Short steps to trigger the fault again, if you can.
+    validations:
+      required: false
