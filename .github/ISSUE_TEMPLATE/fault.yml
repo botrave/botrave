@@ -74,7 +74,7 @@ body:
     id: facts
     attributes:
       label: Output of `botrave report`
-      description: Paste the output of `botrave report`. It prints plain facts only: no paths, names, tokens or session text.
+      description: Paste the output of `botrave report`. It prints plain facts and no paths, names, tokens or session text.
       render: text
     validations:
       required: false
