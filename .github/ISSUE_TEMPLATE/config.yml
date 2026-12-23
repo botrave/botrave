@@ -10,5 +10,5 @@ contact_links:
     url: https://github.com/botrave/botrave/discussions/categories/show
     about: Share how you use botrave.
   - name: Private or security
-    url: mailto:support@botrave.ai
-    about: For private matters or security faults — never a public issue.
+    url: https://github.com/botrave/botrave/security/advisories/new
+    about: Report a security fault privately. For other private matters, write to support@botrave.ai.
