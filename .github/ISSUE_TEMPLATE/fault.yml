@@ -5,15 +5,18 @@ body:
   - type: markdown
     attributes:
       value: |
-        Please check [Discussions](https://github.com/botrave/botrave/discussions) first for setup questions and ideas.
-        For security faults, never open a public issue — see `SECURITY.md` or mail `support@botrave.ai`.
-        Run `botrave report` in a terminal to print the plain version and environment facts below (it prints nothing private).
+        **The quick way:** in botrave, open Settings → Help and feedback → Report a fault. It fills in the version and system fields here.
+        If botrave doesn't start, run `botrave report` in a terminal and copy the facts from there. It prints nothing private.
+
+        A setup question or an idea belongs in [Discussions](https://github.com/botrave/botrave/discussions). A security fault never goes here: [report it privately](https://github.com/botrave/botrave/security/advisories/new) or write to support@botrave.ai.
+
+        Everything you write here is public. Take keys, tokens and private code out of what you paste, also out of screenshots.
 
   - type: textarea
     id: what
     attributes:
       label: What happened?
-      description: A clear, concise description of the fault.
+      description: What you did, and what botrave did then. A screenshot helps.
     validations:
       required: true
 
@@ -30,7 +33,7 @@ body:
     attributes:
       label: botrave version
       description: Output of `botrave --version` (or from `botrave report`).
-      placeholder: "0.11.0"
+      placeholder: "1.0.0"
     validations:
       required: true
 
@@ -62,8 +65,8 @@ body:
     id: cli
     attributes:
       label: Coding CLI(s)
-      description: Which CLI(s) and versions were involved, if any.
-      placeholder: "claude 1.0.24, codex 0.25.0"
+      description: Which ones were involved, with their versions. Write "none" if it has nothing to do with them.
+      placeholder: "claude 2.1.356, codex 0.179.0"
     validations:
       required: true
 
@@ -71,7 +74,7 @@ body:
     id: facts
     attributes:
       label: Output of `botrave report`
-      description: Paste the output of `botrave report`. It prints plain facts only — no paths, names, tokens, or session text.
+      description: Paste the output of `botrave report`. It prints plain facts only: no paths, names, tokens or session text.
       render: text
     validations:
       required: false
@@ -80,6 +83,6 @@ body:
     id: steps
     attributes:
       label: Steps to reproduce
-      description: Short steps to trigger the fault again, if you can.
+      description: Short steps that bring the fault back, if you know them. Say so if it happened only once.
     validations:
       required: false
